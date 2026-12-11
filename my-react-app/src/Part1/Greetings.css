@@ -1,0 +1,15 @@
+.greeting {
+  background: #fff;
+  border-left: 5px solid var(--green);
+  padding: 12px 16px;
+  margin: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.greeting h2 {
+  margin: 0 0 4px;
+}
+.greeting p {
+  margin: 0;
+  color: var(--muted);
+}
